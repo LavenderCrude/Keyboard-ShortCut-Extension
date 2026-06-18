@@ -1,0 +1,72 @@
+/* Overlay */
+#shortcut-overlay {
+  position: fixed;
+
+  top: 40px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 999999;
+
+  width: 520px;
+
+  padding: 10px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Search Input */
+#shortcut-search-box {
+  width: 100%;
+
+  padding: 14px 18px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.25) !important;
+
+  color: black !important;
+
+  -webkit-text-fill-color: black !important;
+
+  font-size: 17px;
+  font-weight: 500;
+
+  backdrop-filter: blur(1px);
+
+  box-sizing: border-box;
+}
+
+/* Placeholder */
+#shortcut-search-box::placeholder {
+  color: rgba(0, 0, 0, 0.45) !important;
+}
+
+/* All matched items */
+.shortcut-highlight {
+  outline: 3px solid rgba(209, 46, 46, 0.1) !important;
+
+  border-radius: 8px !important;
+
+  transition: all 0.14s ease;
+}
+
+/* Selected item fallback */
+.shortcut-selected {
+  outline: 3px solid rgba(255, 0, 0, 0.18) !important;
+
+  border-radius: 8px !important;
+}
