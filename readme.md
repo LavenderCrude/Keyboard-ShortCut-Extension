@@ -12,7 +12,7 @@ A browser extension that enables keyboard-first webpage navigation.
 - Real-time DOM scanning
 - Optimized for low-end devices
 
-## Tech Stack
+## Tech Stackk
 
 - JavaScript
 - HTML
